@@ -1,0 +1,58 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.3.
+org/TR/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta charset="UTF-8">
+<title>用户注册</title>
+</head>
+<body>
+<h2>用户注册</h2>
+<from id="forml" name="forml" method="post" action="exam11_reg_do.jsp">
+<table width="54%" border="1">
+<tr>
+<td width="39%"><p>用户名</p></td>
+<td width="61%"><label><input name="username" type="text" id="username"/>
+</label></td>
+</tr>
+<tr>
+<td>密码</td>
+<td><label><input name="password" type="password" id="password"/>
+</label></td>
+</tr>
+<tr>
+<td>性别</td>
+<td><label>
+<input name="sex" type="radio" value="male" checked="checked"/>男
+<input name="sex" type="radio" value="female" checked="checked"/>女
+</label></td>
+</tr>
+<tr>
+<td>E-mail</td>
+<td><label><input name="email" type="text" id="email/>
+</label></td>
+</tr>
+<tr>
+<td>熟悉开发语言</td>
+<td><label><input name="lan" type="checkbox" id="lan" value="java"/>java
+<input name="lan" type="checkbox" id="lan" value="C"/>C
+<input name="lan" type="checkbox" id="lan" value="C#"/>C#
+</label></td>
+</tr>
+<tr>
+<td>个人介绍</td>
+<td><label><textarea name="intro" rows="3" id="intro"></textarea>
+</label></td>
+</tr>
+<tr>
+<td colspan="2"><label>
+<div align="center">
+<input type="reset" name="Submit" value="重置"/>
+<input type="submit" name="Submit2" value="提交"/>
+</div>
+</label></td>
+</tr>
+</table>
+</from>
+
+</body>
+</html>
