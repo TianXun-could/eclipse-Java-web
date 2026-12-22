@@ -29,7 +29,7 @@ public class CharFilter implements Filter {
 
         String content = request.getParameter("content");
         if (content != null) {
-            if (content.indexOf("ÎÒ°®Äã") == -1) {
+            if (content.indexOf("I LOVE YOU") == -1) {
                 chain.doFilter(request, response);
             } else {
                 response.setContentType("text/html;charset=UTF-8");
