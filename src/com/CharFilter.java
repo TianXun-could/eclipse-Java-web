@@ -25,13 +25,15 @@ public class CharFilter implements Filter {
 
     public void doFilter(ServletRequest request, ServletResponse response, FilterChain chain)
             throws IOException, ServletException {
+        request.setCharacterEncoding("UTF-8");
+
         String content = request.getParameter("content");
         if (content != null) {
-            if (content.indexOf("AA") == -1) {
+            if (content.indexOf("我爱你") == -1) {
                 chain.doFilter(request, response);
             } else {
                 response.setContentType("text/html;charset=UTF-8");
-                response.getWriter().println("内容含有非法字符 AA，请求被拦截！");
+                response.getWriter().println("内容含有非法字符，请求被拦截！");
             }
         } else {
             chain.doFilter(request, response);
